@@ -76,3 +76,4 @@ YYYY-MM-DD HH:MM
 2026-06-20 18:00
 ```
 ## Ссылка на видео:
+https://disk.yandex.ru/i/TONyxKmWTWgmTQ
